@@ -10,4 +10,9 @@ public non-sealed class Atendente extends Funcionario {
         this.senha = senha;
         administrador = false;
     }
+
+    public int getValorCaixa(){return valorCaixa;}
+
+    public void setValorCaixa(int valorCaixa){this.valorCaixa = valorCaixa;}
+
 }
