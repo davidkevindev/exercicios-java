@@ -1,11 +1,10 @@
 package exercicio02;
-import org.junit.Test;
 import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args){
         Scanner scan = new Scanner(System.in);
-        Clock clock = new Clock();
+        Clock clock = null;
 
         String clockType;
 
@@ -16,9 +15,24 @@ public class Main {
             Brazilian
             --""");
 
-        clockType = scan.nextLine();
+        while(true) {
+            clockType = scan.nextLine();
 
-        clock.clockTime(clockType, 21, 49, 33);
+            if (clockType.equalsIgnoreCase("American")) {
+                clock = new AmericanClock();
+            } else if (clockType.equalsIgnoreCase("Brazilian")) {
+                clock = new BrazilianClock();
+            } else {
+                return;
+            }
+
+            clock.setHour(24);
+            clock.setMinute(60);
+            clock.setSecond(60);
+
+            clock.setTime(clock);
+            System.out.println(clock.getTime());
+        }
 
     }
 }

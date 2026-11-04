@@ -1,6 +1,6 @@
 package exercicio02;
 
-public sealed class Clock permits AmericanClock, BrazilianClock {
+public abstract sealed class Clock permits AmericanClock, BrazilianClock {
     protected int hour;
     protected int minute;
     protected int second;
@@ -10,7 +10,11 @@ public sealed class Clock permits AmericanClock, BrazilianClock {
     }
 
     public void setHour(int hour) {
-        this.hour = hour;
+        if(hour >= 0 && hour <= 23){
+            this.hour = hour;
+        }else{
+            System.out.println("Invalid hour! Expected a value from 0 to 23.");
+        }
     }
 
     public int getMinute() {
@@ -18,7 +22,11 @@ public sealed class Clock permits AmericanClock, BrazilianClock {
     }
 
     public void setMinute(int minute) {
-        this.minute = minute;
+        if(minute >= 0 && minute < 60){
+            this.minute = minute;
+        }else{
+            System.out.println("Invalid minute! Expected a value from 0 to 59.");
+        }
     }
 
     public int getSecond() {
@@ -26,25 +34,16 @@ public sealed class Clock permits AmericanClock, BrazilianClock {
     }
 
     public void setSecond(int second) {
-        this.second = second;
-    }
-
-    public void clockTime(String clockType, int hour, int minute, int second){
-        AmericanClock americanClock = new AmericanClock();
-        BrazilianClock brazilianClock = new BrazilianClock();
-
-        if(clockType.equalsIgnoreCase("American")){
-            americanClock.setHour(hour);
-            americanClock.setMinute(minute);
-            americanClock.setSecond(second);
-            americanClock.AmericanClock();
-        }else if(clockType.equalsIgnoreCase("Brazilian")){
-            brazilianClock.setHour(hour);
-            brazilianClock.setMinute(minute);
-            brazilianClock.setSecond(second);
-            brazilianClock.BrazilianClock();
+        if(second >= 0 && second < 60) {
+            this.second = second;
         }else{
-            System.out.println("Invalid value");
+            System.out.println("Invalid second! Expected a value from 0 to 59.");
         }
     }
+
+    public String getTime(){
+        return String.format("%02d:%02d:%02d", hour, minute, second);
+    };
+
+    public abstract void setTime(Clock clock);
 }
