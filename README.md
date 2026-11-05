@@ -1,3 +1,8 @@
+
+# Repositório dedicado a documentar meus exercícios de prática e testes utilizando Java
+### Atualizações dos códigos ira acontecer conforme minha evolução acontece nos estudos
+
+# Exercícios:
 #### 01 - Crie uma hierarquia de classes que definam os tipos de usuários de um sistema, use os seguintes requisitos:   
 
 - Classe Gerente que terá os atributos: Nome, Email, Senha e um atributo que informa se ele é administrador, esse último deve ser sempre verdadeiro;  

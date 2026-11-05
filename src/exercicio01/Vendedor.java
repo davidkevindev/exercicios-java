@@ -10,4 +10,9 @@ public non-sealed class Vendedor extends Funcionario {
         this.senha = senha;
         administrador = false;
     }
+
+    public int getQuantidadeVendas(){return quantidadeVendas;}
+
+    public void setQuantidadeVendas(int quantidadeVendas){this.quantidadeVendas = quantidadeVendas;}
+
 }
