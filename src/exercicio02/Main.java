@@ -4,7 +4,7 @@ import java.util.Scanner;
 public class Main {
     public static void main(String[] args){
         Scanner scan = new Scanner(System.in);
-        Clock clock = null;
+        Clock clock;
 
         String clockType;
 
@@ -26,9 +26,9 @@ public class Main {
                 return;
             }
 
-            clock.setHour(24);
-            clock.setMinute(60);
-            clock.setSecond(60);
+            clock.setHour(14);
+            clock.setMinute(57);
+            clock.setSecond(8);
 
             clock.setTime(clock);
             System.out.println(clock.getTime());

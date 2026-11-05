@@ -10,6 +10,10 @@ public non-sealed class AmericanClock extends Clock {
             hour -= 12;
         }
 
+        if(hour == 0){
+            hour = 12;
+        }
+
         setHour(hour);
         setMinute(clock.getMinute());
         setSecond(clock.getSecond());
