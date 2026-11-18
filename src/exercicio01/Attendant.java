@@ -4,15 +4,24 @@ public non-sealed class Attendant extends Employee {
 
     private int cashBalance;
 
-    public Attendant(String name, String mail, String password){
+    public Attendant(String name, String email, String password){
         this.name = name;
-        this.mail = mail;
+        this.email = email;
         this.password = password;
         admin = false;
     }
 
-    public int getCashBalance(){return cashBalance;}
+    public int getCashBalance(){
+        return cashBalance;
+    }
 
-    public void setCashBalance(int cashBalance){this.cashBalance = cashBalance;}
+    public void setCashBalance(int cashBalance){
+        this.cashBalance = cashBalance;
+    }
+
+    public void receivedPayment(int valuePayment){
+        setCashBalance(getCashBalance() + valuePayment);
+        System.out.println("Received payment successful!");
+    }
 
 }
