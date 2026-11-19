@@ -1,14 +1,15 @@
 package exercicio01;
 
 public non-sealed class Seller extends Employee {
-
     private int salesCount;
 
-    public Seller(String name, String email, String password){
+    public Seller(){}
+
+    public Seller(String name, String email, String password, boolean admin){
         this.name = name;
         this.email = email;
         this.password = password;
-        admin = false;
+        this.admin = admin;
     }
 
     public int getSalesCount(){
@@ -19,8 +20,12 @@ public non-sealed class Seller extends Employee {
         this.salesCount = salesCount;
     }
 
-    public void newSale(){
-        setSalesCount(getSalesCount()+1);
-        System.out.println("Sale completed successful!");
+    public void newSale() {
+        if (!admin) {
+            setSalesCount(getSalesCount() + 1);
+            System.out.println("Sale completed successful!");
+        }else{
+            System.out.println("User does not have permission to perform this operation");
+        }
     }
 }

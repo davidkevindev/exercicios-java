@@ -28,31 +28,42 @@ public sealed class Employee permits Manager, Seller, Attendant {
     public void login(String name, String password) {
         if(name.equals(this.name) && password.equals(this.password)){
             System.out.println("Login successful!");
-            this.userOn = true;
+            setUserOn(true);
+
         }else{
-            System.out.println("Error: " + this.name + " " + this.password);
+            System.out.println("Error, please try again");
+
         }
     }
 
-    public void logout(){
-        System.out.println("Logout successful");
-        this.userOn = false;
-        System.exit(0);
+    public void logout() {
+        if (getUserOn()) {
+            System.out.println("Logout successful");
+            setUserOn(false);
+            System.exit(0);
+
+        }else{
+            System.out.println("User is not logged");
+
+        }
     }
 
-    public void updateProfile(String name, String email, String password, boolean userOn) {
+    public void updateProfile(String name, String email, String password) {
 
         if (!name.equals(this.name) || !password.equals(this.password) || !email.equals(this.email)) {
-                if (this.userOn) {
+                if (getUserOn()) {
                     System.out.println("User information updated successfully!");
-                    this.name = name;
-                    this.email = email;
-                    this.password = password;
+                    setName(name);
+                    setEmail(email);
+                    setPassword(password);
+
                 }else {
                     System.out.println("User login required");
+
                 }
             } else {
                 System.out.println("No changes were made");
+
             }
         }
 
@@ -60,9 +71,11 @@ public sealed class Employee permits Manager, Seller, Attendant {
 
         if(!password.equals(this.password)) {
             System.out.println("Password updated successful!");
+            setPassword(password);
+
         }else{
             System.out.println("No changes were made");
+
         }
     }
-
 }
