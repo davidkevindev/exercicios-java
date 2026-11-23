@@ -1,6 +1,6 @@
 package exercicio01;
 
-public sealed class Employee permits Manager, Seller, Attendant {
+public abstract sealed class Employee permits Manager, Seller, Attendant {
     protected String name;
     protected String email;
     protected String password;
@@ -40,7 +40,6 @@ public sealed class Employee permits Manager, Seller, Attendant {
         if (getUserOn()) {
             System.out.println("Logout successful");
             setUserOn(false);
-            System.exit(0);
 
         }else{
             System.out.println("User is not logged");
@@ -78,4 +77,40 @@ public sealed class Employee permits Manager, Seller, Attendant {
 
         }
     }
+
+    protected int cashBalance;
+    protected int salesCount;
+
+    public int getCashBalance() {
+        return cashBalance;
+    }
+
+    public void setCashBalance(int cashBalance) {
+        this.cashBalance = cashBalance;
+    }
+
+    public int getSalesCount() {
+        return salesCount;
+    }
+
+    public void setSalesCount(int salesCount) {
+        this.salesCount = salesCount;
+    }
+
+    public void generateFinancialReport(int salesCount, int cashBalance){
+        System.out.println("User does not have permission to perform this operation");
+    }
+
+    public void consultSales(int salesCount) {
+        System.out.println("Sales: " + salesCount);
+    }
+
+    public void newSale() {
+        System.out.println("User does not have permission to perform this operation");
+    }
+
+    public void receivedPayment(int valuePayment) {
+        System.out.println("User does not have permission to perform this operation");
+    }
+
 }
