@@ -1,9 +1,9 @@
 package exercicio04;
 
-public record Culture() implements TaxCalculator {
+public record Culture(double value) implements TaxCalculator {
 
     @Override
-    public double calculateTax(double value){
+    public double calculateTax(){
         return value * 0.04;
     }
 }

@@ -32,28 +32,28 @@ public class Main {
     static void foodTax(){
         System.out.print("Enter the product value to calculate tax: ");
         double valueProduct = scan.nextDouble();
-        System.out.print("Product tax: " + (new Food().calculateTax(valueProduct)) + " Product value: " + valueProduct);
+        System.out.println("Product tax: " + (new Food(valueProduct).calculateTax()) + " Product value: " + valueProduct);
         scan.nextLine();
     }
 
     static void healthTax(){
         System.out.print("Enter the product value to calculate tax: ");
         double valueProduct = scan.nextDouble();
-        System.out.print("Product tax: " + (new HealthAndWellBeing().calculateTax(valueProduct)) + " Product value: " + valueProduct);
+        System.out.println("Product tax: " + (new HealthAndWellBeing(valueProduct).calculateTax()) + " Product value: " + valueProduct);
         scan.nextLine();
     }
 
     static void clothingTax(){
         System.out.print("Enter the product value to calculate tax: ");
         double valueProduct = scan.nextDouble();
-        System.out.print("Product tax: " + (new Clothing().calculateTax(valueProduct)) + " Product value: " + valueProduct);
+        System.out.println("Product tax: " + (new Clothing(valueProduct).calculateTax()) + " Product value: " + valueProduct);
         scan.nextLine();
     }
 
     static void cultureTax(){
         System.out.print("Enter the product value to calculate tax: ");
         double valueProduct = scan.nextDouble();
-        System.out.print("Product tax: " + (new Culture().calculateTax(valueProduct)) + " Product value: " + valueProduct);
+        System.out.println("Product tax: " + (new Culture(valueProduct).calculateTax()) + " Product value: " + valueProduct);
         scan.nextLine();
     }
 }
