@@ -3,9 +3,12 @@
 ### Atualizações dos códigos ira acontecer conforme minha evolução acontece nos estudos
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 # Exercícios:
 #### 01 - Crie uma hierarquia de classes que definam os tipos de usuários de um sistema, use os seguintes requisitos:   
 =======
+=======
+>>>>>>> c0bcefb (ex 05 finalizado)
 ## Exercícios:
 ### 01 - Crie uma hierarquia de classes que definam os tipos de usuários de um sistema, use os seguintes requisitos:   
 >>>>>>> c0bcefb (ex 05 finalizado)
@@ -55,5 +58,9 @@
 
 - Quadrado: possui o valor dos seus lados
 - Retângulo: possui os valores de base e altura
+<<<<<<< HEAD
+- Circulo: possui o atributo raio
+>>>>>>> c0bcefb (ex 05 finalizado)
+=======
 - Circulo: possui o atributo raio
 >>>>>>> c0bcefb (ex 05 finalizado)
