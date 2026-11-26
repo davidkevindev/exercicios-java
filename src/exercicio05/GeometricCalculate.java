@@ -1,5 +1,5 @@
 package exercicio05;
 
-public interface geometricCalculate {
+public interface GeometricCalculate {
     public double calculateArea();
 }
