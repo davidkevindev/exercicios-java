@@ -4,6 +4,7 @@
 
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 # Exercícios:
 #### 01 - Crie uma hierarquia de classes que definam os tipos de usuários de um sistema, use os seguintes requisitos:   
 =======
@@ -12,6 +13,10 @@
 ## Exercícios:
 ### 01 - Crie uma hierarquia de classes que definam os tipos de usuários de um sistema, use os seguintes requisitos:   
 >>>>>>> c0bcefb (ex 05 finalizado)
+=======
+## Exercícios:
+### 01 - Crie uma hierarquia de classes que definam os tipos de usuários de um sistema, use os seguintes requisitos:   
+>>>>>>> dev
 
 - Classe Gerente que terá os atributos: Nome, Email, Senha e um atributo que informa se ele é administrador, esse último deve ser sempre verdadeiro;  
 
@@ -27,11 +32,16 @@
 
 - A classe Atendente deve ter os métodos Receber pagamentos (onde o método recebe um valor que deve ser incrementado no valor em caixa), Fechar o caixa, Realizar Login, Realizar logoff, alterar dados e alterar senha; 
 
+<<<<<<< HEAD
 #### 02 - Escreve uma hierarquia de classes para criação de relógios:
 
 <<<<<<< HEAD
 - Relógios para diferentes lugares do mundo, defina uma classe pai que tenha as propriedades Hora, minuto e segundo com seus respectivos getters e setters (atendendo as regras do funcionamento de um relógio) e um método que deverá retornar a hora no formato HH:MM:SS, a partir dessa classe crie 2 implementações, uma chamada relógio Americano e outra chamada relógio Brasileiro, lembrando que para o relógio americano não existem as horas de 13 até 24. Defina também na super classe um método que ficará por responsabilidade da classe que estende-la definir seu funcionamento, esse método deve receber um relógio ( independente da implementação) e deve-se extrair as informações dele e usa-la no objeto que recebeu para setar as novas informações do relógio. 
 =======
+=======
+### 02 - Escreve uma hierarquia de classes para criação de relógios:
+
+>>>>>>> dev
 - Relógios para diferentes lugares do mundo, defina uma classe pai que tenha as propriedades Hora, minuto e segundo com seus respectivos getters e setters (atendendo as regras do funcionamento de um relógio) e um método que deverá retornar a hora no formato HH:MM:SS, a partir dessa classe crie 2 implementações, uma chamada relógio Americano e outra chamada relógio Brasileiro, lembrando que para o relógio americano não existem as horas de 13 até 24. Defina também na super classe um método que ficará por responsabilidade da classe que estende-la definir seu funcionamento, esse método deve receber um relógio ( independente da implementação) e deve-se extrair as informações dele e usa-la no objeto que recebeu para setar as novas informações do relógio. 
 
 ### 03 -  Escreva um código para enviar mensagens de marketing.
@@ -59,8 +69,12 @@
 - Quadrado: possui o valor dos seus lados
 - Retângulo: possui os valores de base e altura
 <<<<<<< HEAD
+<<<<<<< HEAD
 - Circulo: possui o atributo raio
 >>>>>>> c0bcefb (ex 05 finalizado)
 =======
 - Circulo: possui o atributo raio
 >>>>>>> c0bcefb (ex 05 finalizado)
+=======
+- Circulo: possui o atributo raio
+>>>>>>> dev
