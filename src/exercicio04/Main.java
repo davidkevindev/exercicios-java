@@ -1,3 +1,7 @@
+/*
+Exercício focado em polimorfismo e interface.
+ */
+
 package exercicio04;
 import java.util.Scanner;
 

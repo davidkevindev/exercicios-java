@@ -1,3 +1,9 @@
+/*
+Exercício focado em interface e lambda
+MessageService definida como interface funcional e lambda, no Main a expressão
+lambda utiliza a mensagem armazenada pelo método da interface Funcional.
+ */
+
 package exercicio03;
 import java.util.Scanner;
 

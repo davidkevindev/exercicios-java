@@ -1,5 +1,8 @@
-package exercicio05;
+/*
+Exercício focado em polimorfismo e interface.
+ */
 
+package exercicio05;
 import java.util.Scanner;
 
 public class Main {

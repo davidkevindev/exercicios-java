@@ -1,3 +1,9 @@
+/*
+Exercício focado em hierarquia de classes, herança e polimorfismo
+Clock define comportamentos comuns e as classes AmericanClock
+e BrazilianClock herdam e sobrescrevem esses métodos.
+ */
+
 package exercicio02;
 import java.util.Scanner;
 

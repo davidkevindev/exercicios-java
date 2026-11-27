@@ -1,3 +1,9 @@
+/*
+Exercício focado em hierarquia de classes, herança e polimorfismo
+Employee define características e comportamentos comuns, e Manager,
+Seller e Attendant herdam esses métodos e sobrescrevem.
+
+ */
 package exercicio01;
 import java.util.ArrayList;
 import java.util.Scanner;
